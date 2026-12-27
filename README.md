@@ -1,24 +1,4 @@
 
-<h1 align="center"> Hi there 👋  I'm Berkan</h1>
-<h3 align="center">A passionate React Native Developer</h3>
-
- I am a fourth-year university student and I stand out with my interest in software development. Here's some more detailed information:
-
-As I approach the end of my university life, my interest in software development is stronger than ever.
-I specifically focus on mobile application development using React Native technology.
-I am currently using React Native and I have had the opportunity to work on many projects during this period.
-I constantly strive to improve and learn more.
-If you have questions or want to learn more about my projects, feel free to contact us. I would be happy to be with you on my development journey!
-
-
-<img align ="right" alt="Coding" width="400" src = "https://media.tenor.com/A-xepNszV9YAAAAi/ai-bot.gif">
-
-
-
-- 🔭 I’m currently working on [AI Wallpaper Creator App](https://github.com/DBerkan/AI-Image-Generator-React-Native)
-
-- 🌱 I’m currently learning **React Native,Node.js**
-
 - 📫 How to reach me **berkanhalil1907@outlook.com**
 
 
